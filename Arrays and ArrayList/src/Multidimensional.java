@@ -12,7 +12,7 @@ public class Multidimensional {
 //                {7, 8, 9}
 //        };
 
-        int[][] arr = new int[3][2];
+        int[][] arr = new int[3][3];
         System.out.println(arr.length); //no. of rows
 
         //input
@@ -23,9 +23,23 @@ public class Multidimensional {
             }
         }
 
-        System.out.println(Arrays.toString(arr[0]));
-        System.out.println(Arrays.toString(arr[1]));
-        System.out.println(Arrays.toString(arr[2]));
+        //outoput
+//        for (int row = 0; row < arr.length; row++) {
+//            //for each column in every row
+//            for (int col = 0; col < arr[row].length; col++) { //arr[row].length fixes a row and give the number of columns in that row
+//                System.out.print(arr[row][col] + " ");
+//            }
+//            System.out.println();
+//        }
+
+        for (int row = 0; row < arr.length; row++) {
+
+            System.out.println(Arrays.toString(arr[row]));
+        }
+
+//        System.out.println(Arrays.toString(arr[0]));
+//        System.out.println(Arrays.toString(arr[1]));
+//        System.out.println(Arrays.toString(arr[2]));
 
 
 
