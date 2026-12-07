@@ -23,7 +23,7 @@ public class Multidimensional {
             }
         }
 
-        //outoput
+        //output
 //        for (int row = 0; row < arr.length; row++) {
 //            //for each column in every row
 //            for (int col = 0; col < arr[row].length; col++) { //arr[row].length fixes a row and give the number of columns in that row
@@ -32,14 +32,17 @@ public class Multidimensional {
 //            System.out.println();
 //        }
 
-        for (int row = 0; row < arr.length; row++) {
+//        for (int row = 0; row < arr.length; row++) {
+//
+//            System.out.println(Arrays.toString(arr[row]));
+//        }
 
-            System.out.println(Arrays.toString(arr[row]));
+
+        //Enhanced for loop
+        for (int[] a : arr){
+            System.out.println(Arrays.toString(a));
         }
 
-//        System.out.println(Arrays.toString(arr[0]));
-//        System.out.println(Arrays.toString(arr[1]));
-//        System.out.println(Arrays.toString(arr[2]));
 
 
 
