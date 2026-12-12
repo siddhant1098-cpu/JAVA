@@ -1,7 +1,7 @@
 public class Main{
     public static void main(String[] args) {
         int[] arr = {-18, -12, -4, 0, 1, 2, 3, 4, 15, 16, 18, 22, 45, 99};
-        int target = 4;
+        int target = 0;
         int ans = BinarySearch(arr, target);
 
         System.out.println("The number " + target + " was found at: " + ans);
@@ -32,6 +32,6 @@ public class Main{
 
         }
 
-        return -1;
+        return -(Integer.MAX_VALUE);
     }
 }
