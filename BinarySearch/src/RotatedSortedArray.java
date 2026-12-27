@@ -6,8 +6,9 @@ public class RotatedSortedArray {
         if(FirstTry != -1){
             System.out.println(FirstTry);
         }
-
-        System.out.println((search(arr, 1, pivot, arr.length)));
+        else {
+            System.out.println((search(arr, 1, pivot, arr.length)));
+        }
     }
 
     static int findpivot (int[] arr){
