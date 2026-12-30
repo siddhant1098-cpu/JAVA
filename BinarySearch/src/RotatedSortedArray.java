@@ -1,48 +1,37 @@
-public class RotatedSortedArray {
+public class RotatedSortedArray{
     public static void main(String[] args) {
-        int[] arr = {3, 4, 5, 6, 7, 0, 1, 2};
-        int pivot = findpivot(arr);
-        int FirstTry = search(arr, 1, 0, pivot);
-        if(FirstTry != -1){
-            System.out.println(FirstTry);
-        }
-        else {
-            System.out.println((search(arr, 1, pivot, arr.length)));
-        }
+        int[] nums = {3, 4, 5, 6, 7, 0, 1, 2};
+        int target = 5;
+        int ans = seach(nums, target);
+        System.out.println(ans);
     }
 
-    static int findpivot (int[] arr){
+    static int seach(int[] arr, int target){
         int start = 0;
-        int end = arr.length;
-        int mid = 0;
+        int end = arr.length-1;
 
-        while(start<end){
-            mid = (start+end)/2;
-            if (arr[mid]>arr[mid+1]){
+        while(start<=end){
+            int mid = start + ((end-start)/2);
+            if(arr[mid] == target){
                 return mid;
             }
-            else{
-                end = mid;
-            }
-        }
-        return mid;
-
-    }
-    static int search(int[] arr, int target, int start, int end){
-
-        while (start<end){
-            int mid = (start+end)/2;
-            if(target<arr[mid]){
-                end = mid-1;
-            }
-            else if(target>arr[mid]){
-                start = mid+1;
+            if(arr[start]<= arr[mid]){//then that part is sorted
+                if(target>=arr[start] && target<=arr[mid]){
+                    end = mid-1;
+                }
+                else{
+                    start = mid+1;
+                }
             }
             else{
-                return mid;
+                if(target>=arr[mid] && target<=arr[end]){
+                    start = mid+1;
+                }
+                else{
+                    end = mid-1;
+                }
             }
         }
-
         return -1;
     }
 }
