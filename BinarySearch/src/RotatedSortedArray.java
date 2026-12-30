@@ -1,12 +1,12 @@
 public class RotatedSortedArray{
     public static void main(String[] args) {
-        int[] nums = {3, 4, 5, 6, 7, 0, 1, 2};
-        int target = 5;
-        int ans = seach(nums, target);
+        int[] nums = {3, 4, 5, 6, 7, 8, 1, 2, 3, 3, 3};
+        int target = 3;
+        int ans = search(nums, target);
         System.out.println(ans);
     }
 
-    static int seach(int[] arr, int target){
+    static int search(int[] arr, int target){
         int start = 0;
         int end = arr.length-1;
 
